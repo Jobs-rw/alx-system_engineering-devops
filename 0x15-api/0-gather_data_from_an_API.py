@@ -9,6 +9,8 @@ from requests import get
 from sys import argv
 
 
+import utils.transport
+import utils.session
 if __name__ == "__main__":
     response = get('https://jsonplaceholder.typicode.com/todos/')
     data = response.json()
